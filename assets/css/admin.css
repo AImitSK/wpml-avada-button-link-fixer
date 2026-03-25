@@ -1,0 +1,46 @@
+.wblf-wrap { max-width: 980px; }
+.wblf-header { background: #1d2327; color: white; padding: 20px 25px; border-radius: 8px; margin-bottom: 25px; display: flex; align-items: center; gap: 15px; }
+.wblf-header h1 { color: white; margin: 0; font-size: 1.4em; }
+.wblf-header p { color: #a7aaad; margin: 4px 0 0; font-size: .9em; }
+.wblf-version { background: #2271b1; color: white; font-size: .7em; padding: 2px 7px; border-radius: 3px; vertical-align: middle; margin-left: 8px; }
+.wblf-card { background: white; border-radius: 8px; padding: 20px 25px; margin-bottom: 20px; box-shadow: 0 1px 4px rgba(0,0,0,.08); border: 1px solid #e2e4e7; }
+.wblf-card h2 { margin-top: 0; font-size: 1.1em; color: #1d2327; border-bottom: 1px solid #f0f0f1; padding-bottom: 12px; margin-bottom: 16px; }
+.wblf-lang-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 10px; }
+.wblf-lang-item { display: flex; align-items: center; gap: 8px; padding: 8px 12px; background: #f6f7f7; border-radius: 6px; border: 1px solid #e2e4e7; }
+.wblf-lang-item label { font-weight: 500; cursor: pointer; margin: 0; }
+.wblf-lang-code { font-size: .75em; color: #646970; background: #e2e4e7; padding: 1px 6px; border-radius: 3px; font-family: monospace; }
+.wblf-actions { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+.wblf-btn { padding: 10px 22px; border-radius: 6px; border: none; font-size: .95em; font-weight: 600; cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; gap: 6px; transition: opacity .15s; }
+.wblf-btn:hover { opacity: .85; }
+.wblf-btn-dry { background: #f0b429; color: #1d2327; }
+.wblf-btn-live { background: #00a32a; color: white; }
+.wblf-notice-dry { background: #fff8e5; border-left: 4px solid #f0b429; padding: 12px 16px; border-radius: 0 6px 6px 0; font-size: .9em; }
+.wblf-notice-live { background: #edfaef; border-left: 4px solid #00a32a; padding: 12px 16px; border-radius: 0 6px 6px 0; font-size: .9em; }
+.wblf-notice-warn { background: #fcf0f1; border-left: 4px solid #d63638; padding: 12px 16px; border-radius: 0 6px 6px 0; font-size: .9em; }
+.wblf-notice-info { background: #f0f6fc; border-left: 4px solid #2271b1; padding: 12px 16px; border-radius: 0 6px 6px 0; font-size: .9em; }
+.wblf-stats { display: flex; gap: 16px; flex-wrap: wrap; margin: 20px 0; }
+.wblf-stat { background: #f6f7f7; border-radius: 8px; padding: 16px 22px; text-align: center; flex: 1; min-width: 120px; border: 1px solid #e2e4e7; }
+.wblf-stat .num { font-size: 2.2em; font-weight: 700; color: #2271b1; line-height: 1; }
+.wblf-stat .num.green { color: #00a32a; }
+.wblf-stat .num.orange { color: #f0b429; }
+.wblf-stat .num.gray { color: #646970; }
+.wblf-stat .lbl { font-size: .8em; color: #646970; margin-top: 6px; }
+.wblf-lang-section h3 { background: #2271b1; color: white; padding: 8px 16px; border-radius: 6px; font-size: .95em; margin: 20px 0 10px; }
+.wblf-page { background: white; border-radius: 6px; border: 1px solid #e2e4e7; padding: 12px 16px; margin: 8px 0; }
+.wblf-page.changed { border-left: 4px solid #00a32a; }
+.wblf-page.skipped { border-left: 4px solid #e2e4e7; opacity: .6; }
+.wblf-page.notfound { border-left: 4px solid #f0b429; }
+.wblf-page-title { font-weight: 600; font-size: .95em; }
+.wblf-link-change { font-family: monospace; font-size: .8em; background: #f6f7f7; padding: 6px 10px; border-radius: 4px; margin: 6px 0; }
+.wblf-link-old { color: #d63638; }
+.wblf-link-new { color: #00a32a; }
+.wblf-link-notfound { color: #f0b429; }
+.wblf-saved { color: #00a32a; font-size: .82em; margin-top: 4px; }
+.wblf-error { color: #d63638; font-size: .82em; margin-top: 4px; }
+#wblf-confirm-overlay { display: none; position: fixed; inset: 0; background: rgba(0,0,0,.5); z-index: 9999; align-items: center; justify-content: center; }
+#wblf-confirm-overlay.active { display: flex; }
+#wblf-confirm-box { background: white; border-radius: 10px; padding: 30px; max-width: 440px; width: 90%; box-shadow: 0 10px 40px rgba(0,0,0,.2); }
+#wblf-confirm-box h3 { margin-top: 0; color: #d63638; }
+#wblf-confirm-box .actions { display: flex; gap: 10px; margin-top: 20px; }
+details summary { cursor: pointer; color: #646970; font-size: .82em; margin-top: 6px; }
+.wblf-skipped-list { font-size: .8em; font-family: monospace; background: #f6f7f7; padding: 6px 10px; border-radius: 4px; margin-top: 4px; }
